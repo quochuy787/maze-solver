@@ -12,7 +12,7 @@
 
 | Generate | BFS Solve | BFS vs DFS Compare |
 |---|---|---|
-| ![Generate](screenshots/generate.png) | ![BFS](screenshots/bfs.png) | ![Compare](screenshots/compare.png) |
+| ![Generate](https://github.com/quochuy787/maze-solver/blob/main/maze-solver/screenshots/generate.png) | ![BFS](screenshots/bfs.png) | ![Compare](screenshots/compare.png) |
 
 ---
 
